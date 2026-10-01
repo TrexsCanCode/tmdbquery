@@ -2,7 +2,13 @@ from unittest import TestCase
 
 import pytest
 
-from tmdbquery import _filter_movies, _generate_movie_title, _parse_movie_cast_credits, _parse_movie_crew_credits, find_link
+from tmdbquery import (
+    _filter_movies,
+    _generate_movie_title,
+    _parse_movie_cast_credits,
+    _parse_movie_crew_credits,
+    find_link,
+)
 
 
 class TestTmdbQuery(TestCase):
